@@ -17,7 +17,9 @@
     1. DEFACTORING as a method of code criticism (connects to 1, but situated in a broader intellectual context) [WE SHOULD PRE-PUBLISH AT THIS POINT]
     2. textual scholarship and critical editing, code as text
     3. STS: what do we see in the Underwood & Seller's work with respect to methodological changes and modes of knowledge production (computational narratives). Especially considering the selection of features (most_common vs. binomial_select) as a reflection on Underwood & Seller's understanding of their audience
-  
+
+[Fragments by Underwood/Sellers that ‘beg’ reflexive analysis]
+
 ### TODO: house cleaning
 
 - Clean out the github repostior (removing extraneous code) and write a new README for this specific project
