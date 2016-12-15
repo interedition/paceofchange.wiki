@@ -1,5 +1,23 @@
 Assumptions/hypothesis made in the figshare article that could be tested, or rather: do we see evidence in the code that this happened?
 
+This is based on the figshare, because…
+
+## WOW
+
+In the final publication the methodological section is removed and no mention in the body text is made of code or open process etc. That is relegated to a footnote on page 326: "5 We used the logistic regression functions from Pedregosa et al. 2011 and visualized results using Wickham 2009. For our own code, see Underwood 2015."
+
+That is very interesting: we see two levels of 'hiding' (need better word) of the method(ological) aspects. First there's remarks like the eye-roll in the code, which means that certain things aren't spelled out in the figshare/article. Second there's the marked changes between figshare and publication: there's no methodology section, and no references to repo, data in the repo, or code (apart from bibliographic reference). Of course, we don't know if that's authors, editors, or reviewers.)
+
+
+## Structure of theoretical frame may be
+
+- Peer review problem (lit. background)
+- Approach (what is defactoting)
+- Overview of methodological clues and hooks in figshare
+- Defactoring (actual notebook) + interweave methodological 'clues' with notebook
+- Discussion of marked differences between code, figshare, publication, on the methodological level
+- Discussio of defactoring and this type of peer review as a whole
+
 1) If we choose venues of review that turn out to have no selection standards in common, the works in our reviewed sample won’t share many characteristics, and it will be hard to distinguish them from the random sample. (3)
 
 2) Likewise, if it turns out that the nature of literary prestige changed completely over the course of this century, we will discover that it’s impossible to model the century as a single unit. (3)
@@ -57,3 +75,7 @@ They used "regularized logistic regression" (34) "we’ve limited our interpreti
 ## BIBLIOGRAPHIC DATA
 
 "Bibliographic information about the volumes we used is available on Github at [github.com/tedunderwood/paceofchange](http://github.com/tedunderwood/paceofchange). That site also includes our model’s predictions for all volumes, and the weights it assigned to different words. We’ve also shared our code and raw word-frequency data for the volumes, so readers who have Python 3 (with the scikit-learn module) can replicate our results." (36)
+
+
+
+##
