@@ -24,7 +24,7 @@ We need to put together an outline of the whole article. Here a rough sketch:
 * Method - introduce defactoring as a method. we describe what we are going to do
 * Results - This is the descriptive analysis of Ted's code, an instance of defactoring. focus is on working through each part of Ted's code. Describing what it is doing, but not getting too bogged down by findings or theoretical concepts
 * Discussion - This is where we discuss and critically unpack some of the things we found in Ted's code in the previous section. Such as the `binormal_select` the "eyeroll", the parallel narrative and the touch points between them.
-* Conclusion - discusion about defactoring and the motivating questions about code in scholarship. 
+* Conclusion - discussion about defactoring and the motivating questions about code in scholarship. 
 
 
 
