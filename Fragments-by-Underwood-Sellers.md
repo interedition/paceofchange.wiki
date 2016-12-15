@@ -86,7 +86,7 @@ They used "regularized logistic regression" (34) "we’ve limited our interpreti
 
 "In training the model we “normalize” word frequencies by the standard deviation for each word (across the whole dataset). So when we use the model to illuminate specific passages, we also divide coefficients by the standard deviation. This tells us, roughly, how much a single occurrence of a given word would affect the model’s prediction, which is what we’re trying to dramatize when we quote a passage. We’ve rendered words in red if they’re in the top 1300 features by this metric, and colored them blue if they’re in the bottom 1300. The main weakness of this strategy is that it understates the aggregate importance of common words. We mentioned that feminine pronouns contribute to a poem’s odds of being reviewed, and that first- person plural pronouns detract. But there are a number of other syntactic preferences latent in the model. A paratactic style is prestigious (“and,” “but,” “or”). The future tense is not. These rhetorical patterns are harder to interpret than the thematic patterns we’ve foregrounded, but they could be at least as important." (35)
 
-*BIBLIOGRAPHIC DATA*
+*Bibliographic data*
 
 "Bibliographic information about the volumes we used is available on Github at [github.com/tedunderwood/paceofchange](http://github.com/tedunderwood/paceofchange). That site also includes our model’s predictions for all volumes, and the weights it assigned to different words. We’ve also shared our code and raw word-frequency data for the volumes, so readers who have Python 3 (with the scikit-learn module) can replicate our results." (36)
 
