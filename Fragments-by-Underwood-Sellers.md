@@ -1,4 +1,4 @@
-Assumptions/hypothesis made in the figshare article that could be tested, or rather: do we see evidence in the code that this happened?
+Assumptions/hypotheses made in the figshare article that could be tested, or rather: do we see evidence in the code that this happened?
 
 This is based on the figshare, because…
 
@@ -12,7 +12,8 @@ That is very interesting: we see two levels of 'hiding' (need better word) of th
 ## Structure of theoretical frame may be
 
 - Peer review problem (lit. background)
-- Approach (what is defactoting)
+- Approach (what is defactoring?)
+  - also (i think) levels of review: content/literature theoretical (no), methodological (yes), code (yes)
 - Overview of methodological clues and hooks in figshare
 - Defactoring (actual notebook) + interweave methodological 'clues' with notebook
 - Discussion of marked differences between code, figshare, publication, on the methodological level
