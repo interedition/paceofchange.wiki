@@ -18,7 +18,7 @@
     2. textual scholarship and critical editing, code as text
     3. STS: what do we see in the Underwood & Seller's work with respect to methodological changes and modes of knowledge production (computational narratives). Especially considering the selection of features (most_common vs. binomial_select) as a reflection on Underwood & Seller's understanding of their audience
 
-[Fragments by Underwood/Sellers that ‘beg’ reflexive analysis]
+[[Fragments by Underwood/Sellers]] that could be focal points for reflexive analysis of the code.
 
 ### TODO: house cleaning
 
