@@ -9,3 +9,9 @@ Keywords:
 - representation
 
 of the data. analytical focus, is on the data and on the representstions of the data.
+
+Joris: why does a set of different representations of the *same* data allow us to infer firm statements about that data. Epistemologically, this is very weird. We haven't added anything NEW to the data, yet we are drawing NEW conclusions. However, we are REMOVING information from data. when we do the logistic regression we are compressing the data. looking for correlation, looking for one pattern (the hypothesis representation). The implication is the insight, the information already exists in the data, but we (humans) can't see it. 
+
+> the statue is already there, it just needs to be liberated from teh stone.
+
+begs the question, there are probably multiple insights living in the data (just as there are multiple posisble sculptures in the block of stone). This then leads matt to wonder, what are the limits? Does all knowledge in the universe potentially live inside the data? 
