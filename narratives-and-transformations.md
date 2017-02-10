@@ -15,3 +15,7 @@ Joris: why does a set of different representations of the *same* data allow us t
 > the statue is already there, it just needs to be liberated from teh stone.
 
 begs the question, there are probably multiple insights living in the data (just as there are multiple posisble sculptures in the block of stone). This then leads matt to wonder, what are the limits? Does all knowledge in the universe potentially live inside the data? 
+
+
+
+**Computational Narrative** - A computational narrative is composed of a series of *representations* and *transformations*. They are composed by human and non-human actors (see latour). Computational narratives have, by their very nature, discrete components due to the design of computational technology (computer architecture, programming language design, etc.). Computational narratives document the provenance of representations and transformations. Computational narratives are linear (this one is bold and I'm not convinced is true just yet...)
